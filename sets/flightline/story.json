@@ -1,0 +1,35 @@
+{
+  "title": "Flight line model preview",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "beats": [
+    {
+      "line": "Ramp flyover",
+      "seconds": 4,
+      "style": "town",
+      "scene": "flightline"
+    },
+    {
+      "line": "Cessna 172 detail",
+      "seconds": 3,
+      "style": "town",
+      "scene": "flightline"
+    },
+    {
+      "line": "Dispatch interior",
+      "seconds": 4,
+      "style": "town",
+      "scene": "flightline"
+    },
+    {
+      "line": "Stue character reveal",
+      "seconds": 3,
+      "style": "town",
+      "scene": "flightline"
+    }
+  ],
+  "sound": {
+    "bed": "none"
+  }
+}
