@@ -1,0 +1,96 @@
+{
+  "title": "A missing dog",
+  "scenes": [
+    {
+      "duration": 8,
+      "location": "Neighborhood",
+      "actors": [
+        {
+          "id": "boy",
+          "preset": "Little Boy",
+          "x": 2.7,
+          "z": 17
+        },
+        {
+          "id": "officer",
+          "preset": "Police Officer",
+          "x": 2.7,
+          "z": 14,
+          "yaw": 180,
+          "lookAt": "boy"
+        }
+      ],
+      "cues": [
+        {
+          "at": 0,
+          "actor": "boy",
+          "move": {
+            "x": 2.7,
+            "z": 15.1,
+            "duration": 2.5
+          }
+        },
+        {
+          "at": 2.5,
+          "actor": "boy",
+          "lookAt": "officer",
+          "face": "Sad",
+          "dialogue": "I can't find my dog.",
+          "until": 5
+        },
+        {
+          "at": 5,
+          "actor": "officer",
+          "dialogue": "We'll help you find him.",
+          "until": 8
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "location": "Neighborhood",
+      "camera": {
+        "shot": "Wide shot"
+      },
+      "actors": [
+        {
+          "id": "boy",
+          "preset": "Little Boy",
+          "x": 2.7,
+          "z": 15
+        },
+        {
+          "id": "officer",
+          "preset": "Police Officer",
+          "x": 3.3,
+          "z": 15
+        }
+      ],
+      "cues": [
+        {
+          "at": 0,
+          "caption": "Together, they searched the town.",
+          "until": 4
+        },
+        {
+          "at": 0,
+          "actor": "boy",
+          "move": {
+            "x": 2.7,
+            "z": 12,
+            "duration": 4
+          }
+        },
+        {
+          "at": 0,
+          "actor": "officer",
+          "move": {
+            "x": 3.3,
+            "z": 12,
+            "duration": 4
+          }
+        }
+      ]
+    }
+  ]
+}
