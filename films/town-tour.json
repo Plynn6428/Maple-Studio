@@ -1,0 +1,239 @@
+{
+  "title": "Welcome to Maple Town",
+  "scenes": [
+    {
+      "location": "Police Station",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Police Officer",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Police Station"
+    },
+    {
+      "location": "Hospital",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Doctor",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Hospital"
+    },
+    {
+      "location": "School",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Student",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "School"
+    },
+    {
+      "location": "Town Hall",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Mayor",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Town Hall"
+    },
+    {
+      "location": "Grocery Store",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Alex",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Grocery Store"
+    },
+    {
+      "location": "Fire Station",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Firefighter",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Fire Station"
+    },
+    {
+      "location": "Park",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Little Girl",
+          "spot": "entrance",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Park"
+    },
+    {
+      "location": "Cafe",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Chef",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Cafe"
+    },
+    {
+      "location": "Library",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Teacher",
+          "spot": "sidewalk",
+          "yaw": 180,
+          "action": "Wave"
+        }
+      ],
+      "camera": {
+        "position": [
+          -3,
+          2.7,
+          19
+        ],
+        "target": [
+          0,
+          2.1,
+          12
+        ]
+      },
+      "caption": "Library"
+    }
+  ]
+}
