@@ -39,13 +39,13 @@ jobs:
           PY
       - name: Test still
         run: node render.mjs stills 1
-      - name: Render five-second silent draft
-        run: node render.mjs video --res 540 --lite --draft --until 5 --silent
+      - name: Render five-second full-quality comparison
+        run: node render.mjs video --full --until 5 --silent
       - name: Upload output
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: cloud-animation-test
+          name: cloud-animation-full-quality
           path: |
             upstream/roblox-shorts/template/stills/*.jpg
             upstream/roblox-shorts/template/out/video.mp4
