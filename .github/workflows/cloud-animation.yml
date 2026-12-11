@@ -1,6 +1,12 @@
 name: Cloud animation test
 on:
   workflow_dispatch:
+    inputs:
+      quality:
+        description: Rendering quality
+        type: choice
+        options: [draft, final]
+        default: draft
   push:
     paths:
       - '.github/workflows/cloud-animation.yml'
@@ -39,13 +45,20 @@ jobs:
           PY
       - name: Test still
         run: node render.mjs stills 1
-      - name: Render five-second full-quality comparison
-        run: node render.mjs video --full --until 5 --silent
+      - name: Render sample
+        env:
+          QUALITY: ${{ inputs.quality || 'draft' }}
+        run: |
+          if [ "$QUALITY" = final ]; then
+            node render.mjs video --full --until 5 --silent
+          else
+            node render.mjs video --res 540 --lite --draft --until 5 --silent
+          fi
       - name: Upload output
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: cloud-animation-full-quality
+          name: cloud-animation-${{ inputs.quality || 'draft' }}
           path: |
             upstream/roblox-shorts/template/stills/*.jpg
             upstream/roblox-shorts/template/out/video.mp4
