@@ -1,0 +1,31 @@
+name: Render film
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: Film JSON path in repository
+        required: true
+        default: films/missing-dog.json
+      fps:
+        description: Frames per second
+        default: '24'
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Render
+        env:
+          FILM: ${{ inputs.film }}
+          FPS: ${{ inputs.fps }}
+        run: node tools/render.cjs "$FILM" output.mp4 "$FPS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maple-film
+          path: output.mp4
