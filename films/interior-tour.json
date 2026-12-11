@@ -1,0 +1,291 @@
+{
+  "title": "Inside Maple Town",
+  "scenes": [
+    {
+      "location": "Living Room",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Alex",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Living Room"
+    },
+    {
+      "location": "Bedroom",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Little Girl",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Bedroom"
+    },
+    {
+      "location": "Kitchen",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Grandma",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Kitchen"
+    },
+    {
+      "location": "Classroom",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Teacher",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Classroom"
+    },
+    {
+      "location": "Hospital Room",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Doctor",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Hospital Room"
+    },
+    {
+      "location": "Police Office",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Police Officer",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Police Office"
+    },
+    {
+      "location": "Mayor Office",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Mayor",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Mayor Office"
+    },
+    {
+      "location": "Grocery Interior",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Alex",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Grocery Interior"
+    },
+    {
+      "location": "Cafe Interior",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Chef",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Cafe Interior"
+    },
+    {
+      "location": "Library Interior",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Teacher",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Library Interior"
+    },
+    {
+      "location": "Fire Station Interior",
+      "duration": 3,
+      "actors": [
+        {
+          "id": "host",
+          "preset": "Firefighter",
+          "spot": "center",
+          "yaw": 180,
+          "action": "Idle"
+        }
+      ],
+      "camera": {
+        "position": [
+          -2.8,
+          2.5,
+          15.6
+        ],
+        "target": [
+          0,
+          1.35,
+          10
+        ]
+      },
+      "caption": "Fire Station Interior"
+    }
+  ]
+}
