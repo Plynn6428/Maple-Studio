@@ -1,0 +1,54 @@
+name: Cloud animation test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/cloud-animation.yml'
+      - 'production/**'
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: upstream/roblox-shorts/template
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: bibek0k/Roblox-Shorts-Engine
+          ref: bee126b5319fd5bf079b9efd978e40ca987f18d9
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Configure Chromium for isolated CI runner
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('render.mjs')
+          s = p.read_text()
+          old = "args: ['--enable-webgl'"
+          assert old in s
+          p.write_text(s.replace(old, "args: ['--no-sandbox', '--disable-setuid-sandbox', '--enable-webgl'"))
+          PY
+      - name: Test still
+        run: node render.mjs stills 1
+      - name: Render five-second silent draft
+        run: node render.mjs video --res 540 --lite --draft --until 5 --silent
+      - name: Upload output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-animation-test
+          path: |
+            upstream/roblox-shorts/template/stills/*.jpg
+            upstream/roblox-shorts/template/out/video.mp4
+            upstream/LICENSE
+            upstream/THIRD_PARTY_NOTICES.md
+          if-no-files-found: warn
